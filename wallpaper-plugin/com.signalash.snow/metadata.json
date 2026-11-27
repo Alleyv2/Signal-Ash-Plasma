@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Signal Ash"
+      }
+    ],
+    "Category": "",
+    "Description": "Signal Ash living winter city with SDDM-matched two-depth snow",
+    "EnabledByDefault": true,
+    "Icon": "weather-snow",
+    "Id": "com.signalash.snow",
+    "License": "GPL-3.0-or-later",
+    "Name": "Signal Ash — Living Snow",
+    "Version": "1.5"
+  }
+}

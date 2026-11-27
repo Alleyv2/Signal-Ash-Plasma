@@ -1,0 +1,16 @@
+{
+  "KPlugin": {
+    "Id": "SignalAsh",
+    "Name": "Signal Ash",
+    "Description": "Graphite Plasma surfaces with an oxblood signal line",
+    "Version": "1.1.0",
+    "License": "CC0-1.0",
+    "EnabledByDefault": true,
+    "Authors": [
+      {
+        "Name": "Signal Ash / Codex"
+      }
+    ]
+  },
+  "X-Plasma-API": "5.0"
+}

@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+action="${1:-}"
+value="${2:-}"
+scene="${2:-0}"
+muted="${3:-0}"
+volume="${4:-18}"
+
+case "${action}" in
+  scene)
+    [[ "${value}" =~ ^[0-4]$ ]] || exit 2
+    script="var list=desktops(); for(var i=0;i<list.length;i++){list[i].currentConfigGroup=['Wallpaper','com.signalash.snow','General'];list[i].writeConfig('SceneIndex',${value});}"
+    ;;
+  mute)
+    [[ "${value}" =~ ^[01]$ ]] || exit 2
+    state=false
+    [[ "${value}" == "1" ]] && state=true
+    script="var list=desktops(); for(var i=0;i<list.length;i++){list[i].currentConfigGroup=['Wallpaper','com.signalash.snow','General'];list[i].writeConfig('MusicMuted',${state});}"
+    ;;
+  volume)
+    [[ "${value}" =~ ^[0-9]+$ ]] || exit 2
+    (( value >= 6 && value <= 36 )) || exit 2
+    script="var list=desktops(); for(var i=0;i<list.length;i++){list[i].currentConfigGroup=['Wallpaper','com.signalash.snow','General'];list[i].writeConfig('MusicMuted',false);list[i].writeConfig('MusicVolume',${value}/100.0);}"
+    ;;
+  sync)
+    [[ "${scene}" =~ ^[0-4]$ ]] || exit 2
+    [[ "${muted}" =~ ^[01]$ ]] || exit 2
+    [[ "${volume}" =~ ^[0-9]+$ ]] || exit 2
+    state=false
+    [[ "${muted}" == "1" ]] && state=true
+    script="var list=desktops(); for(var i=0;i<list.length;i++){list[i].currentConfigGroup=['Wallpaper','com.signalash.snow','General'];list[i].writeConfig('SceneIndex',${scene});list[i].writeConfig('MusicMuted',${state});list[i].writeConfig('MusicVolume',${volume}/100.0);}"
+    ;;
+  *)
+    exit 2
+    ;;
+esac
+
+qdbus6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "${script}" >/dev/null

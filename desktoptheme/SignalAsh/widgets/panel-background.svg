@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+  <defs>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Background{color:#10151b}.ColorScheme-Highlight{color:#73838f}</style>
+    <linearGradient id="panel" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="60"><stop stop-color="#1a2129" stop-opacity=".87"/><stop offset="1" stop-color="#0b1016" stop-opacity=".91"/></linearGradient>
+  </defs>
+  <rect id="hint-tile-center" width="4" height="4" x="0" y="0" fill="#ff00ff"/>
+  <rect id="center" x="20" y="20" width="32" height="32" fill="url(#panel)"/>
+  <rect id="top" x="20" y="12" width="32" height="8" fill="url(#panel)"/>
+  <rect id="bottom" x="20" y="52" width="32" height="8" fill="url(#panel)"/>
+  <rect id="left" x="12" y="20" width="8" height="32" fill="url(#panel)"/>
+  <rect id="right" x="52" y="20" width="8" height="32" fill="url(#panel)"/>
+  <path id="topleft" d="M12 20v-8h8v8z" fill="url(#panel)"/>
+  <path id="topright" d="M52 12h8v8h-8z" fill="url(#panel)"/>
+  <path id="bottomleft" d="M12 52h8v8h-8z" fill="url(#panel)"/>
+  <path id="bottomright" d="M52 52h8v8h-8z" fill="url(#panel)"/>
+</svg>

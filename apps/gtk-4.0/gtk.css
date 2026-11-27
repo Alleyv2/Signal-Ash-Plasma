@@ -1,0 +1,22 @@
+@define-color accent_bg_color #5e6f7c;
+@define-color accent_fg_color #fafafb;
+@define-color accent_color #9aabb7;
+@define-color window_bg_color #12161c;
+@define-color window_fg_color #d3d9df;
+@define-color view_bg_color #11151b;
+@define-color view_fg_color #d3d9df;
+@define-color headerbar_bg_color #0f1217;
+@define-color headerbar_fg_color #d8dde3;
+@define-color card_bg_color #181d24;
+@define-color card_fg_color #d3d9df;
+@define-color popover_bg_color #141820;
+@define-color popover_fg_color #d3d9df;
+@define-color border_color #39434d;
+@define-color warning_bg_color #9a744c;
+@define-color error_bg_color #a7474f;
+@define-color success_bg_color #56806e;
+
+selection {
+  background-color: #5e6f7c;
+  color: #fafafb;
+}

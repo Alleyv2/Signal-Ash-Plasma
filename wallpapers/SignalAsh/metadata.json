@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Id": "SignalAsh",
+    "Name": "Signal Ash — Winter Transmission",
+    "Description": "Original post-punk anime winter wallpaper",
+    "Version": "1.0.0",
+    "License": "CC0-1.0",
+    "Authors": [
+      {
+        "Name": "Signal Ash / Codex"
+      }
+    ]
+  }
+}

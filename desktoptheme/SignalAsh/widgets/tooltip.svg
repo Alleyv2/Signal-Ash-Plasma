@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+  <rect id="hint-tile-center" width="4" height="4" fill="#ff00ff"/>
+  <rect id="center" x="20" y="20" width="32" height="32" fill="#0b0e12" fill-opacity=".98"/>
+  <rect id="top" x="20" y="14" width="32" height="6" fill="#1c222b"/>
+  <rect id="bottom" x="20" y="52" width="32" height="6" fill="#090b0e"/>
+  <rect id="left" x="14" y="20" width="6" height="32" fill="#10141a"/>
+  <rect id="right" x="52" y="20" width="6" height="32" fill="#10141a"/>
+  <path id="topleft" d="M14 20v-6h6v6z" fill="#1c222b"/><path id="topright" d="M52 14h6v6h-6z" fill="#1c222b"/>
+  <path id="bottomleft" d="M14 52h6v6h-6z" fill="#090b0e"/><path id="bottomright" d="M52 52h6v6h-6z" fill="#090b0e"/>
+</svg>

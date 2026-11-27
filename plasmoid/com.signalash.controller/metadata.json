@@ -1,0 +1,20 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Signal Ash / Codex"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Clickable scene and ambience controls for Signal Ash",
+    "EnabledByDefault": true,
+    "Icon": "preferences-desktop-wallpaper",
+    "Id": "com.signalash.controller",
+    "License": "GPL-3.0-or-later",
+    "Name": "Signal Ash Controller",
+    "Version": "1.0.1"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

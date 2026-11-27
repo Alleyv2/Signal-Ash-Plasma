@@ -1,0 +1,46 @@
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
+[kdeglobals][General]
+ColorScheme=SignalAsh
+font=Noto Sans,10,-1,5,50,0,0,0,0,0
+menuFont=Noto Sans,10,-1,5,50,0,0,0,0,0
+smallestReadableFont=Noto Sans,8,-1,5,50,0,0,0,0,0
+toolBarFont=Noto Sans,10,-1,5,50,0,0,0,0,0
+
+[kdeglobals][Icons]
+Theme=Tela-dark
+
+[kcminputrc][Mouse]
+cursorTheme=breeze_cursors
+
+[plasmarc][Theme]
+name=SignalAsh
+
+[kwinrc][org.kde.kdecoration2]
+BorderSize=Tiny
+BorderSizeAuto=false
+ButtonsOnLeft=
+ButtonsOnRight=IAX
+library=org.kde.breeze
+theme=Breeze
+
+[kwinrc][Windows]
+Placement=Smart
+
+[kwinrc][Plugins]
+blurEnabled=true
+contrastEnabled=true
+kwin4_effect_fadeEnabled=true
+kwin4_effect_scaleEnabled=true
+wobblywindowsEnabled=false
+
+[kwinrc][Effect-Blur]
+BlurStrength=7
+NoiseStrength=3
+
+[ksplashrc][KSplash]
+Theme=com.signalash.desktop
+
+[Wallpaper]
+Image=SignalAsh
